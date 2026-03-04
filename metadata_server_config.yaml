@@ -1,0 +1,24 @@
+# Metadata Server Configuration
+metadata_server:
+  # Server connection settings
+  server:
+    ip_address: "127.0.0.1"
+    port: 9000
+
+  # Object name for Pyro4 registration
+  object_name: "metadata_server"
+  
+  # Storage node URIs for connection
+  storage_nodes:
+    uris:
+      - "PYRO:storage_node@127.0.0.1:9001"
+      - "PYRO:storage_node@127.0.0.1:9002"
+  
+  # Load balancing algorithm settings
+  algorithm:
+    type: "round-robin"  # Options: round-robin, thresholding, balancing
+    threshold_percentage: 0.3  # For thresholding algorithm (30%)
+  
+  # Connection timeout settings
+  connection:
+    timeout: 3  # seconds

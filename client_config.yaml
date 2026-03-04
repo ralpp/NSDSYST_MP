@@ -1,0 +1,13 @@
+# Client Configuration
+client:
+  # Server connection settings
+  server:
+    ip_address: "127.0.0.1"
+    port: 9000
+  
+  # Object name for Pyro4 connection
+  object_name: "metadata_server"
+  
+  # Connection timeout settings
+  connection:
+    timeout: 10  # seconds

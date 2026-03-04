@@ -1,0 +1,23 @@
+# Storage Node Configuration
+storage_node:
+  # Server connection settings
+  server:
+    ip_address: "127.0.0.1"
+    port: 9001
+  
+  # Object name for Pyro4 registration
+  object_name: "storage_node"
+  
+  # Storage settings
+  storage:
+    directory: "server_folder/"
+    node_id: 1
+    total_capacity: 1000  # in bytes (1_000_000_000 for 1GB)
+  
+  # Text colors for console output
+  colors:
+    red: "\033[31m"
+    green: "\033[32m"
+    yellow: "\033[33m"
+    cyan: "\033[36m"
+    reset: "\033[0m"
